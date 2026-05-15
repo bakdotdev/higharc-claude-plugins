@@ -1,0 +1,12 @@
+{
+  "name": "ha-design-app",
+  "version": "1.0.0",
+  "description": "Higharc Sandbox app authoring guide for Claude Code agents.",
+  "author": {
+    "name": "Higharc"
+  },
+  "homepage": "https://tools.hafds.dev",
+  "license": "UNLICENSED",
+  "keywords": ["higharc", "sandbox", "fds", "claude-code", "internal"],
+  "skills": "./skills/"
+}

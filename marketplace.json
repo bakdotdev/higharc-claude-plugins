@@ -1,0 +1,18 @@
+{
+  "name": "higharc-claude-plugins",
+  "owner": {
+    "name": "Higharc",
+    "url": "https://tools.hafds.dev"
+  },
+  "plugins": [
+    {
+      "name": "ha-design-app",
+      "source": "./plugins/ha-design-app",
+      "description": "Teaches Claude Code how to build apps for the Higharc Sandbox uploader: file layout, what works in the iframe, API-key patterns, FDS-aligned styling (Tailwind v4 + DM Sans + Phosphor icons), and the bridge integration for Anthropic, Notion, Scribe, and Linear MCP services.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Higharc"
+      }
+    }
+  ]
+}
